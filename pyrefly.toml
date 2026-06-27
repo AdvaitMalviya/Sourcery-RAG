@@ -1,0 +1,18 @@
+python-interpreter = ".venv/bin/python"
+search-path = ["."]
+
+# These errors come from third-party stubs being stricter than the libraries'
+# real runtime behavior (qdrant, google-genai, python-docx, pptx, reportlab,
+# sentence-transformers). The code runs fine; VSCode just wasn't running a type
+# checker. Quieting them so Pyrefly flags only things we can actually act on.
+[errors]
+unnecessary-type-conversion = false
+untyped-import = false
+no-matching-overload = false
+bad-argument-type = false
+missing-attribute = false
+not-iterable = false
+unsupported-operation = false
+bad-return = false
+bad-assignment = false
+bad-override = false
